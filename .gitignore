@@ -1,0 +1,35 @@
+# 编译产物与第三方二进制：不入库
+*.exe
+*.dll
+*.node
+*.bin
+*.sys
+*.dat
+
+# 运行期目录：不入库
+# bin/     node.exe 运行时
+# lib/     LibreHardwareMonitorLib.dll 等托管依赖
+# addon/   厂商原生推屏模块 MSDisplayAddon.node，不可分发
+# fonts/   Rajdhani 字体（Google Fonts，OFL）
+# poc/     协议逆向过程脚本
+# logs/    运行日志
+bin/
+lib/
+addon/
+fonts/
+poc/
+logs/
+
+# Rust 版构建输出目录：不入库
+dist/
+
+# 运行期与调试中间文件：不入库
+preview.png
+preview_raw.bin
+now.png
+test_frame.*
+ctrl_seq.json
+init_seq.txt
+vendor_libusb_now.json
+vendor_seq_now.json
+main_ui_review.txt

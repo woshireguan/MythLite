@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/ml-core",
+  "crates/ml-pawnio",
+  "crates/ml-sensor-cpu",
+  "crates/ml-sensor-gpu",
+  "crates/ml-render",
+  "crates/ml-usb",
+  "crates/mythlite",
+]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

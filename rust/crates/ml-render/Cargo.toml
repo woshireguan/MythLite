@@ -1,0 +1,18 @@
+[package]
+name = "ml-render"
+version = "2.0.0"
+edition = "2021"
+license-file = "../../../LICENSE"
+
+[dependencies]
+ml-core = { path = "../ml-core" }
+ttf-parser = "0.25"
+memmap2 = "0.9"
+ab_glyph = "0.2"
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Memory",
+  "Win32_Security",
+] }

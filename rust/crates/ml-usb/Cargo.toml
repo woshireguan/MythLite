@@ -1,0 +1,13 @@
+[package]
+name = "ml-usb"
+version = "2.0.0"
+edition = "2021"
+license-file = "../../../LICENSE"
+
+[dependencies]
+# 设备上显示接口（MI_0003）绑的是 libusb0.sys，Win32 HID API 与 WinUSB 都够不着它，
+# 只有 libusb-0.1 能驱动，这里只依赖 windows-sys 动态加载 libusb0.dll。
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_System_LibraryLoader",
+] }

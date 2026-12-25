@@ -1,0 +1,10 @@
+target/
+
+# 运行与编译需要的文件：覆盖仓库根目录 .gitignore 的通配规则
+!assets/fonts/
+!assets/fonts/*.ttf
+!modules/
+!modules/*.bin
+!crates/ml-usb/data/init_seq.txt
+!crates/mythlite/src/bin/
+!crates/mythlite/src/bin/*.rs

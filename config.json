@@ -1,0 +1,11 @@
+{
+  "refreshMs": 1000,
+  "showCpuPower": true,
+  "showGpuPower": true,
+  "showGpuHotspot": true,
+  "showFans": true,
+  "showTime": false,
+  "showVram": true,
+  "overheadW": 70,
+  "transport": "node"
+}
